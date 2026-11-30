@@ -1,0 +1,16 @@
+{"title":"The Forgotten Umbrella","cast":{
+ "narr":{"name":"","voice":"bm_fable","speed":0.95,"pitch":1.0},
+ "umb":{"name":"Umbrella","voice":"bf_emma","speed":0.95,"pitch":1.08},
+ "kit":{"name":"Kitten","voice":"af_sky","speed":1.0,"pitch":1.25},
+ "cat":{"name":"Cat","voice":"af_nicole","speed":0.95,"pitch":1.05}},
+"lines":[
+ ["narr","Someone left a little red umbrella at the bus stop. Nobody came back for it."],
+ ["umb","Maybe tomorrow they'll remember me."],
+ ["narr","So it waited. In the rain, it sheltered a soggy little kitten."],
+ ["kit","Mrrp. Thank you."],
+ ["narr","In the snow, it kept a family of sparrows warm."],
+ ["narr","In the wind, it held on, even when a spoke snapped."],
+ ["umb","I guess nobody needs an old umbrella."],
+ ["narr","In spring, the kitten came back. All grown up."],
+ ["cat","You kept me dry. Now you're coming home with me."],
+ ["narr","Some things aren't lost. They're just waiting for the right someone."]]}

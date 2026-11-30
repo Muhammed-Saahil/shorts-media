@@ -1,0 +1,14 @@
+{"title":"The Great Voyage","cast":{
+ "narr":{"name":"","voice":"bm_fable","speed":0.97,"pitch":1.0},
+ "fold":{"name":"Captain Fold","voice":"am_puck","speed":1.0,"pitch":1.05},
+ "frog":{"name":"Frog","voice":"am_fenrir","speed":0.95,"pitch":0.85}},
+"lines":[
+ ["narr","Captain Fold was a paper boat with one dream: to cross the ocean."],
+ ["fold","Today, we sail!"],
+ ["narr","He braved the roaring river,"],
+ ["narr","the dark cave of no return,"],
+ ["frog","Ribbit. Need a navigator?"],
+ ["narr","and the stormiest sea anyone had ever seen."],
+ ["fold","Land ho! A whole new world!"],
+ ["narr","It was the backyard pool. Six feet from where he started."],
+ ["frog","Same time tomorrow, Captain?"]]}

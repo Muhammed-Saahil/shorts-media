@@ -1,0 +1,13 @@
+{"title":"Hold My Paw","cast":{
+ "narr":{"name":"","voice":"bm_fable","speed":0.95,"pitch":1.0},
+ "pip":{"name":"Pip","voice":"af_sky","speed":1.05,"pitch":1.2},
+ "mom":{"name":"Mom","voice":"af_heart","speed":0.95,"pitch":1.0}},
+"lines":[
+ ["narr","Every night, sea otters face the same problem. The ocean never stops moving."],
+ ["pip","Mom, what if I float away while I'm sleeping?"],
+ ["mom","Then hold my paw. I won't let go."],
+ ["narr","As the moon rose, the current pulled, and little Pip began to drift."],
+ ["pip","Mom?!"],
+ ["narr","But a paw held on. Then another otter joined. Then another."],
+ ["narr","By morning, the whole family was still together."],
+ ["narr","True fact: sea otters really hold paws while they sleep, so they don't drift apart."]]}

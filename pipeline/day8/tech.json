@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Turn any mesh into a sci-fi hologram with moving scanlines.",
+"In Unreal, take Absolute World Position, mask out Z, and add Time.",
+"Multiply to set line density, then Frac repeats the stripes.",
+"Plug it into Opacity on a translucent material.",
+"In Unity Shader Graph, use a Position node in World space and split out Y.",
+"Add Time, multiply, then Fraction and Step for crisp lines into Alpha.",
+"Pro tip: add a Fresnel rim on top and it really sells the hologram.",
+"Follow for a tech art tip every day."]}

@@ -1,0 +1,15 @@
+{"title":"The Slowest Delivery","cast":{
+ "narr":{"name":"","voice":"bm_fable","speed":0.97,"pitch":1.0},
+ "owl":{"name":"Baker Owl","voice":"bf_emma","speed":1.0,"pitch":1.05},
+ "turtle":{"name":"Shelby","voice":"am_michael","speed":0.82,"pitch":0.9},
+ "bunny":{"name":"Bunny","voice":"af_bella","speed":1.1,"pitch":1.15}},
+"lines":[
+ ["narr","When Bunny ordered a birthday cake, the bakery sent its most careful driver."],
+ ["owl","Here you go, Shelby. Please don't be late!"],
+ ["turtle","Don't worry. I've never dropped a cake."],
+ ["narr","Shelby walked through autumn."],
+ ["narr","Through winter."],
+ ["narr","And all the way through spring."],
+ ["bunny","Shelby?! My birthday was last year!"],
+ ["turtle","I know. I'm early for this one."],
+ ["narr","Bunny now orders her cakes a year in advance."]]}

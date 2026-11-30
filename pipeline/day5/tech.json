@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Hard lines where water meets the shore? Fix it with depth fade.",
+"In Unreal, make the material translucent and add a Depth Fade node.",
+"Plug your opacity in, set Fade Distance, and send the result to Opacity.",
+"It fades over that world space distance, so the edge melts into the ground.",
+"In Unity Shader Graph, take Scene Depth in Eye mode, and subtract the Screen Position's W.",
+"Divide by a fade distance, saturate it, and plug it into Alpha.",
+"Pro tip: turn on Depth Texture in your URP asset, or Scene Depth has nothing to read.",
+"Follow for a tech art tip every day."]}

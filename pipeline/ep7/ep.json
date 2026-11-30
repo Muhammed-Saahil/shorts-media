@@ -1,0 +1,16 @@
+{"title":"The Rooster Who Overslept","cast":{
+ "narr":{"name":"","voice":"bm_fable","speed":0.97,"pitch":1.0},
+ "rooster":{"name":"Rooster","voice":"am_michael","speed":1.1,"pitch":1.15},
+ "cow":{"name":"Cow","voice":"am_fenrir","speed":0.85,"pitch":0.82},
+ "pig":{"name":"Pig","voice":"am_puck","speed":1.05,"pitch":0.95},
+ "mouse":{"name":"Mouse","voice":"af_sky","speed":1.0,"pitch":1.3}},
+"lines":[
+ ["narr","Every morning at six, Rooster woke up the whole farm."],
+ ["rooster","Cock-a-doodle-doooo!"],
+ ["narr","But one Monday, Rooster overslept."],
+ ["cow","Moo? Moo-rning, everyone?"],
+ ["pig","Oink! Wakey wakey!"],
+ ["narr","Nobody moved. Then the tiniest mouse stepped up."],
+ ["mouse","Leave it to me."],
+ ["narr","And set off the farmer's car alarm."],
+ ["rooster","Okay, okay! I'm up!"]]}

@@ -1,0 +1,8 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Want flowing water or lava? Make the texture move.",
+"In Unreal, add a Panner node. Hold P and click to drop one in.",
+"Plug the Panner into the texture's UVs, then set Speed X or Speed Y in Details.",
+"In Unity Shader Graph, use the Tiling And Offset node.",
+"Multiply Time by a speed, and plug it into Offset.",
+"Pro tip: layer two textures panning in different directions. Instant water.",
+"Follow for a tech art tip every day."]}
