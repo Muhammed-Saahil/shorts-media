@@ -1,0 +1,14 @@
+{"title":"Salad Night","cast":{
+ "tomato":{"name":"Tomato","voice":"am_puck","speed":1.05,"pitch":1.08},
+ "egg":{"name":"Egg","voice":"af_sky","speed":1.08,"pitch":1.15},
+ "carrot":{"name":"Carrot","voice":"bm_george","speed":1.0,"pitch":0.97}},
+"lines":[
+ ["tomato","Guys, the chef is making a salad tonight."],
+ ["egg","Phew. Salad means I'm safe, right?"],
+ ["carrot","Not so fast. Last week's salad had boiled eggs in it."],
+ ["egg","Wait. What?"],
+ ["tomato","Relax. I'm the one getting sliced."],
+ ["carrot","And I'm getting grated. Everyone's in this salad."],
+ ["egg","Then I'm rolling out of here!"],
+ ["tomato","He forgot the table ends right there."],
+ ["egg","I'm okay! I'm just a little scrambled."]]}

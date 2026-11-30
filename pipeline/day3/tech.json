@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Static trees look dead. Make them sway in the wind.",
+"In Unreal, add the SimpleGrassWind function and plug it into World Position Offset.",
+"Wind Intensity sets the strength. Wind Speed sets how fast it moves.",
+"Put a gradient mask into Wind Weight, so the trunk stays still and the leaves move.",
+"In Unity Shader Graph, offset the object position by a sine of Time, scaled by height.",
+"Plug it into Vertex Position. The top sways, the base stays planted.",
+"Pro tip: add a second, smaller, faster wave for leaf flutter.",
+"Follow for a tech art tip every day."]}

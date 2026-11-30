@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Want enemies to burn away when they die? Build a dissolve shader.",
+"In Unreal, set the material's Blend Mode to Masked.",
+"Subtract a Dissolve parameter from a noise texture, and plug it into Opacity Mask.",
+"Animate that parameter from Blueprint. The clip value isn't meant for runtime.",
+"In Unity Shader Graph, turn on Alpha Clipping in Graph Settings.",
+"Plug Simple Noise into Alpha, then animate the Alpha Clip Threshold.",
+"Pro tip: add a glowing edge where the noise is cut, for a burning look.",
+"Follow for a tech art tip every day."]}

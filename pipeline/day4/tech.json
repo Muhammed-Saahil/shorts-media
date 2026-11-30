@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Stretched textures on your rocks and cliffs? You don't need new UVs.",
+"In Unreal, use a Texture Object, not a Texture Sample, and feed it into WorldAlignedTexture.",
+"Set Texture Size in world units, then use the XYZ Texture output.",
+"Heads up: it tiles in world space, so moving objects will look like they slide.",
+"In Unity Shader Graph, add the Triplanar node.",
+"Tile scales the texture. Blend softens the seams between the three projections.",
+"Pro tip: it samples the texture three times, so save it for big static props and terrain.",
+"Follow for a tech art tip every day."]}

@@ -1,0 +1,17 @@
+{"title":"Who Ate the Last Cookie?",
+"setting":"kitchen",
+"cast":{
+ "lemon":{"name":"Detective Lemon","voice":"bm_fable","speed":0.95,"pitch":1.0},
+ "apple":{"name":"Apple","voice":"am_puck","speed":1.05,"pitch":1.12},
+ "banana":{"name":"Banana","voice":"af_bella","speed":1.0,"pitch":1.08},
+ "berry":{"name":"Strawberry","voice":"af_heart","speed":1.05,"pitch":1.18}},
+"lines":[
+ ["lemon","Someone ate the last cookie. Nobody leaves this counter."],
+ ["apple","Don't look at me! I'm a healthy snack!"],
+ ["banana","I was asleep in the fruit bowl all night."],
+ ["lemon","Strawberry. You're very quiet."],
+ ["berry","I don't even like cookies!"],
+ ["lemon","Then why are there crumbs on your seeds?"],
+ ["berry","Okay, fine! But Banana helped!"],
+ ["banana","I said I was asleep. Next to the cookie jar."],
+ ["lemon","Case closed. Follow for more fruit crimes."]]}

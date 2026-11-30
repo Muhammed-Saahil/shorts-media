@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Flat bricks look flat. Fake real depth without adding a single polygon.",
+"In Unreal, add the ParallaxOcclusionMapping function and plug in your height map.",
+"Height Ratio sets how deep it looks. Then use Parallax UVs for every texture.",
+"Min and Max Steps trade quality for speed.",
+"In Unity Shader Graph, add the Parallax Occlusion Mapping node.",
+"Set Amplitude and Steps, then feed Parallax UVs into your Sample Texture 2D nodes.",
+"Pro tip: it only moves UVs, so the silhouette stays flat. Use it on walls and floors.",
+"Follow for a tech art tip every day."]}

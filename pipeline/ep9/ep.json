@@ -1,0 +1,14 @@
+{"title":"The Treasure Map","cast":{
+ "narr":{"name":"","voice":"bm_fable","speed":0.97,"pitch":1.0},
+ "bunny":{"name":"Bunny","voice":"af_bella","speed":1.1,"pitch":1.15},
+ "turtle":{"name":"Shelby","voice":"am_michael","speed":0.85,"pitch":0.9}},
+"lines":[
+ ["narr","Bunny found an old map in the attic. A big red X marked the treasure."],
+ ["bunny","Shelby! Pack your shell. We're going on an adventure!"],
+ ["narr","They crossed a wobbly log over a roaring river."],
+ ["turtle","Don't look down. Don't look down. I looked down."],
+ ["narr","They tiptoed through a dark, echoing cave."],
+ ["narr","And climbed the tallest hill, right to the big red X."],
+ ["bunny","Wait. That's our house."],
+ ["narr","Under the doormat, a note from Grandma. The treasure is the trip. And carrot cake is in the oven."],
+ ["turtle","Best. Adventure. Ever."]]}

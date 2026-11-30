@@ -1,0 +1,16 @@
+{"title":"The Little Cloud","cast":{
+ "narr":{"name":"","voice":"bm_fable","speed":0.95,"pitch":1.0},
+ "cloud":{"name":"Little Cloud","voice":"af_sky","speed":1.05,"pitch":1.15},
+ "flower":{"name":"Sunflower","voice":"af_heart","speed":0.9,"pitch":1.05}},
+"lines":[
+ ["narr","High above the town lived a little cloud who wanted just one friend."],
+ ["cloud","Hi! Can I play too?"],
+ ["narr","But every time he got excited, it rained."],
+ ["narr","Everyone ran inside. Again."],
+ ["cloud","Maybe the sky is better without me."],
+ ["narr","So he floated far away, to a field where nothing had grown for months."],
+ ["flower","Please, could you stay a while? We're so thirsty."],
+ ["cloud","You... want me here?"],
+ ["narr","So he laughed, and laughed, and it rained all day."],
+ ["flower","Thank you, friend."],
+ ["narr","Sometimes, the thing that makes you different is exactly what someone needs."]]}

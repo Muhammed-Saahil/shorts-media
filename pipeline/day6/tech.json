@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Animated fire or smoke on a single quad? Use a flipbook.",
+"A flipbook is one texture with every frame laid out in a grid.",
+"In Unreal, add the Flipbook function, set the rows and columns, and plug in your texture.",
+"Animation Phase runs from zero to one, so feed it the frac of Time.",
+"In Unity Shader Graph, add the Flipbook node and set Width and Height to your grid.",
+"Plug Time into Tile, and the Out UVs into Sample Texture 2D.",
+"Pro tip: multiply Time to set the frame rate. Times twelve gives twelve frames a second.",
+"Follow for a tech art tip every day."]}

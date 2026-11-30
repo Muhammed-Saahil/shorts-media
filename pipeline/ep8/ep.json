@@ -1,0 +1,14 @@
+{"title":"The Dance That Draws a Map","cast":{
+ "narr":{"name":"","voice":"bm_fable","speed":0.97,"pitch":1.0},
+ "juno":{"name":"Juno","voice":"af_heart","speed":1.05,"pitch":1.18},
+ "pip":{"name":"Pip","voice":"am_puck","speed":1.05,"pitch":1.12}},
+"lines":[
+ ["narr","Juno the honeybee just found the biggest flower field ever."],
+ ["juno","Wow! Enough nectar for the whole hive!"],
+ ["narr","But bees can't talk. So how do you tell thousands of sisters where it is?"],
+ ["narr","Juno flew home and started to dance."],
+ ["juno","Waggle straight up means fly toward the sun!"],
+ ["juno","The longer I waggle, the farther the flowers."],
+ ["pip","Toward the sun, and far away. Let's go!"],
+ ["narr","And thousands of bees flew straight to the flowers."],
+ ["narr","True fact. Honeybees really use the waggle dance to share directions."]]}
