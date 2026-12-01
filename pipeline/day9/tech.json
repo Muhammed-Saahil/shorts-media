@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Snow only on the tops of your rocks. No painting needed.",
+"In Unreal, add VertexNormalWS and mask the B channel. That's the up direction.",
+"Use it as the Alpha of a Lerp between rock and snow.",
+"Power or a Smoothstep makes the edge sharper.",
+"In Unity Shader Graph, use a Normal Vector node in World space and split out G.",
+"Feed G through Smoothstep, then into the T of a Lerp between rock and snow.",
+"Pro tip: it follows the world, so rotate the rock and the snow stays on top.",
+"Follow for a tech art tip every day."]}

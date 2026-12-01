@@ -1,0 +1,14 @@
+{"title":"The Snowman's Scarf","cast":{
+ "narr":{"name":"","voice":"bm_fable","speed":0.93,"pitch":1.0},
+ "frost":{"name":"Frost","voice":"am_fenrir","speed":0.92,"pitch":0.97},
+ "robin":{"name":"Robin","voice":"af_sky","speed":0.98,"pitch":1.22}},
+"lines":[
+ ["narr","Frost the snowman stood alone on a hill, all winter long."],
+ ["robin","You look cold. Want some company?"],
+ ["frost","I'm a snowman. Cold is kind of my thing."],
+ ["narr","But Robin came back every day. They counted snowflakes and watched the stars."],
+ ["narr","Then spring came. And Frost began to melt."],
+ ["robin","Please don't go."],
+ ["frost","Keep my scarf. Every winter, I'll come back to you."],
+ ["narr","Robin built her nest with his red scarf. It kept her warm all spring."],
+ ["narr","And when the first snow fell, a snowman stood on the hill again."]]}
