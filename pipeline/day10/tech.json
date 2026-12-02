@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Make crystals, buttons and pickups pulse with light. Four nodes.",
+"In Unreal, take Time, multiply it for speed, then run it through Sine.",
+"Sine swings from minus one to one, so remap it to zero to one.",
+"Multiply by a bright color and plug it into Emissive Color.",
+"In Unity Shader Graph, the Time node already has a Sine Time output.",
+"Remap it from minus one, one to zero, one, multiply by a color, and plug it into Emission.",
+"Pro tip: add world position to Time and every crystal pulses at its own moment.",
+"Follow for a tech art tip every day."]}
