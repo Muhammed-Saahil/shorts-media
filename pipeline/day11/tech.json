@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Camera clipping into walls? Fade them out with dither. No translucency needed.",
+"In Unreal, set the material to Masked and add a CameraDepthFade node.",
+"Feed it into the Alpha Threshold of DitherTemporalAA.",
+"Plug that into Opacity Mask. Fade Length sets how soft it gets.",
+"In Unity Shader Graph, turn on Alpha Clipping and add a Dither node.",
+"Feed your fade value into Dither, then plug it into Alpha Clip Threshold.",
+"Pro tip: it stays opaque, so it sorts correctly. Great for foliage too.",
+"Follow for a tech art tip every day."]}

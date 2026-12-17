@@ -1,0 +1,14 @@
+{"title":"Don't Drift Away","cast":{
+ "narr":{"name":"","voice":"bm_fable","speed":0.97,"pitch":1.0},
+ "ollie":{"name":"Ollie","voice":"am_puck","speed":1.02,"pitch":1.1},
+ "mo":{"name":"Mo","voice":"af_heart","speed":1.02,"pitch":1.18}},
+"lines":[
+ ["narr","Ollie and Mo are sea otters. They nap floating on their backs."],
+ ["ollie","Goodnight, Mo! See you in the morning."],
+ ["narr","But while they slept, the waves carried them apart."],
+ ["mo","Ollie? Ollie! Where did you go?"],
+ ["narr","It took all morning to find each other again."],
+ ["ollie","Tonight, let's try something new."],
+ ["narr","They wrapped themselves in long kelp, like a seatbelt. And held paws, just in case."],
+ ["mo","Best sleep ever."],
+ ["narr","True fact. Sea otters wrap up in kelp, and sometimes hold paws, so they don't drift apart while they sleep."]]}
