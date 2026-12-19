@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Paint moss, dirt or puddles right onto a mesh. No new textures.",
+"In Unreal, add a VertexColor node to your material.",
+"Plug its red channel into the Alpha of a Lerp between two textures.",
+"Then open Mesh Paint mode and paint the red channel on your mesh.",
+"In Unity Shader Graph, add a Vertex Color node and split out R.",
+"Feed R into the T of a Lerp, then paint with Polybrush.",
+"Pro tip: subdivide flat walls first. More vertices means smoother strokes.",
+"Follow for a tech art tip every day."]}

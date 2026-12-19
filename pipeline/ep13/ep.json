@@ -1,0 +1,77 @@
+{
+ "title": "The Poorest Kid in School",
+ "cast": {
+  "narr": {
+   "name": "",
+   "voice": "am_liam",
+   "speed": 1.08,
+   "pitch": 1.08
+  },
+  "me": {
+   "name": "Leo",
+   "voice": "am_liam",
+   "speed": 1.05,
+   "pitch": 1.08
+  },
+  "jake": {
+   "name": "Jake",
+   "voice": "am_puck",
+   "speed": 1.12,
+   "pitch": 1.04
+  },
+  "kid": {
+   "name": "Mia",
+   "voice": "af_bella",
+   "speed": 1.12,
+   "pitch": 1.1
+  },
+  "butler": {
+   "name": "Butler",
+   "voice": "bm_george",
+   "speed": 0.95,
+   "pitch": 0.92
+  }
+ },
+ "lines": [
+  [
+   "narr",
+   "I was the poorest kid in my school. And everyone knew it."
+  ],
+  [
+   "jake",
+   "Nice shoes, broke boy. Did you find them in the trash?"
+  ],
+  [
+   "kid",
+   "Ew, he smells like a bus stop!"
+  ],
+  [
+   "me",
+   "They were my dad's."
+  ],
+  [
+   "narr",
+   "Every day, they laughed at me. Every. Single. Day."
+  ],
+  [
+   "narr",
+   "Then one morning, a black car stopped in front of the school."
+  ],
+  [
+   "butler",
+   "Young master Leo. Your father is waiting."
+  ],
+  [
+   "jake",
+   "Wait. You're RICH?!"
+  ],
+  [
+   "narr",
+   "My dad never lost his money. He wanted to see who my real friends were."
+  ],
+  [
+   "me",
+   "Now the whole school wants to be my friend. Too late."
+  ]
+ ]
+}
