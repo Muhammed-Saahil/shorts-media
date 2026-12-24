@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Glass, water, ice. Bend whatever is behind them with refraction.",
+"In Unreal, set Blend Mode to Translucent and Lighting Mode to Surface Translucency Volume.",
+"Set Refraction Method to Index of Refraction, then plug 1.33 into Refraction.",
+"Add a normal map to the Normal input so the bending ripples.",
+"In Unity URP, turn on Opaque Texture and set the graph to Transparent.",
+"Offset Screen Position by a normal map, feed it into Scene Color, then into Base Color.",
+"Pro tip: it's screen space, so it works best on small objects like glasses and jars.",
+"Follow for a tech art tip every day."]}

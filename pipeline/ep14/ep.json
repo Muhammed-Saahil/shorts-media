@@ -1,0 +1,17 @@
+{"title":"My Best Friend Stole My Project","cast":{
+ "narr":{"name":"","voice":"am_liam","speed":1.08,"pitch":1.08},
+ "me":{"name":"Leo","voice":"am_liam","speed":1.08,"pitch":1.08},
+ "max":{"name":"Max","voice":"am_puck","speed":1.1,"pitch":1.03},
+ "teacher":{"name":"Ms. Reed","voice":"bf_emma","speed":1.0,"pitch":1.0},
+ "robot":{"name":"Robot","voice":"am_echo","speed":0.92,"pitch":0.82}},
+"lines":[
+ ["narr","My best friend stole my science project. And won first place."],
+ ["max","I built this robot all by myself!"],
+ ["me","Max! That's MY robot!"],
+ ["max","Prove it."],
+ ["narr","Everyone believed him. Even the teacher."],
+ ["teacher","Max, show us how it works!"],
+ ["narr","But I hid one secret inside that robot."],
+ ["robot","Hello, Leo. My creator."],
+ ["max","Uh oh."],
+ ["teacher","Max. My office. Now."]]}

@@ -15,7 +15,7 @@ def reset(w=540, h=960, samples=24):
     sc.cycles.max_bounces = 4; sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 1; sc.cycles.transparent_max_bounces = 4
     sc.render.resolution_x, sc.render.resolution_y = w, h; sc.render.resolution_percentage = 100
     sc.render.image_settings.file_format = "JPEG"; sc.render.image_settings.quality = 92
-    sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"; sc.view_settings.exposure = -0.2
+    sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"; sc.view_settings.exposure = 0.7
     return sc
 
 def mat(name, col, rough=0.6, tex=None, emit=0.0):
@@ -130,8 +130,8 @@ def world_sky(strength=1.0):
     nt = w.node_tree; bg = nt.nodes["Background"]
     tc = nt.nodes.new("ShaderNodeTexCoord"); sep = nt.nodes.new("ShaderNodeSeparateXYZ"); ramp = nt.nodes.new("ShaderNodeValToRGB")
     nt.links.new(tc.outputs["Generated"], sep.inputs[0]); nt.links.new(sep.outputs["Z"], ramp.inputs["Fac"])
-    ramp.color_ramp.elements[0].position = 0.5; ramp.color_ramp.elements[0].color = (0.75, 0.85, 1.0, 1)
-    ramp.color_ramp.elements[1].position = 0.75; ramp.color_ramp.elements[1].color = (0.12, 0.35, 0.95, 1)
+    ramp.color_ramp.elements[0].position = 0.0; ramp.color_ramp.elements[0].color = (0.75, 0.85, 1.0, 1)
+    ramp.color_ramp.elements[1].position = 0.35; ramp.color_ramp.elements[1].color = (0.12, 0.35, 0.95, 1)
     nt.links.new(ramp.outputs["Color"], bg.inputs["Color"]); bg.inputs["Strength"].default_value = strength
     bpy.ops.object.light_add(type="SUN", rotation=(math.radians(50), math.radians(10), math.radians(30)))
     s = bpy.context.object; s.data.energy = 3.0; s.data.angle = math.radians(3)
