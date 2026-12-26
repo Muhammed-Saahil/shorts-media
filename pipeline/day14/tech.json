@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"A thousand copies of one tree look fake. Give each one its own color.",
+"In Unreal, add a PerInstanceRandom node. Every instance gets its own number.",
+"Use it as the Alpha of a Lerp between two greens.",
+"It works on foliage painted with the Foliage tool and instanced meshes.",
+"In Unity Shader Graph, take the Object node's Position.",
+"Feed it into the Seed of a Random Range node, then into the T of a Lerp.",
+"Pro tip: keep the two colors close. Small changes look natural.",
+"Follow for a tech art tip every day."]}
