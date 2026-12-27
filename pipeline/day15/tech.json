@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Three grayscale textures for one material? Pack them into one.",
+"Occlusion in red, Roughness in green, Metallic in blue. That's an ORM map.",
+"In Unreal, set its Compression to Masks, no sRGB.",
+"Then wire R to Ambient Occlusion, G to Roughness and B to Metallic.",
+"In Unity, untick sRGB on the texture's import settings.",
+"Split it in Shader Graph, and use One Minus on green for Smoothness.",
+"Pro tip: one texture instead of three means fewer samples and less memory.",
+"Follow for a tech art tip every day."]}
