@@ -1,0 +1,15 @@
+{"title":"Grandpa's Secret Gift","cast":{
+ "narr":{"name":"","voice":"am_liam","speed":1.08,"pitch":1.08},
+ "me":{"name":"Leo","voice":"am_liam","speed":1.08,"pitch":1.08},
+ "ryan":{"name":"Ryan","voice":"am_puck","speed":1.12,"pitch":1.04},
+ "grandpa":{"name":"Grandpa","voice":"bm_george","speed":0.92,"pitch":0.88}},
+"lines":[
+ ["narr","Every birthday, my rich cousin gets the best gifts. I get socks."],
+ ["ryan","Socks again? My dad got me a gaming PC!"],
+ ["me","Thanks, Grandpa."],
+ ["narr","But Grandpa winked at me and whispered."],
+ ["grandpa","Check the left sock, kiddo."],
+ ["narr","Inside was an old golden key."],
+ ["grandpa","My workshop is yours now. Every invention inside."],
+ ["ryan","WAIT. What about ME?"],
+ ["grandpa","You got a computer, Ryan. Enjoy it."]]}
