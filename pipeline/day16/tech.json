@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Close up, big normal maps get blurry. Add a tiny detail normal on top.",
+"In Unreal, sample your base normal, plus a detail normal tiled ten times.",
+"Blend them with BlendAngleCorrectedNormals, then plug the result into Normal.",
+"Put FlattenNormal on the detail map to control its strength.",
+"In Unity Shader Graph, sample both normal maps and add a Normal Blend node.",
+"Set its Mode to Reoriented for correct results, then plug it into Normal.",
+"Pro tip: just adding normals together looks wrong. Always blend them.",
+"Follow for a tech art tip every day."]}
