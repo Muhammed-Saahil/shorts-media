@@ -1,0 +1,16 @@
+{"title":"My Sister Took All the Credit","cast":{
+ "narr":{"name":"","voice":"am_liam","speed":1.08,"pitch":1.08},
+ "me":{"name":"Leo","voice":"am_liam","speed":1.08,"pitch":1.08},
+ "zoe":{"name":"Zoe","voice":"af_bella","speed":1.12,"pitch":1.12},
+ "mom":{"name":"Mom","voice":"af_nicole","speed":1.0,"pitch":1.0}},
+"lines":[
+ ["narr","My big sister always took credit for everything I did."],
+ ["zoe","Mom! I washed the car all by myself!"],
+ ["me","I washed it. She was on her phone."],
+ ["mom","Great job, Zoe! Here's twenty bucks."],
+ ["narr","So this time, I set a trap."],
+ ["me","Mom, who fixed the broken window?"],
+ ["zoe","Me! Obviously!"],
+ ["mom","Funny. The window broke this morning. Your baseball was inside."],
+ ["zoe","Wait... what?"],
+ ["me","Should've let me take the credit."]]}
