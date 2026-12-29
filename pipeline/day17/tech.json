@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Big floors show the same tile again and again. Break it up with macro variation.",
+"In Unreal, sample a grainy noise texture with a tiny UV tiling, like 0.05.",
+"Use it as the Alpha of a Lerp between your color and a darker copy.",
+"Stack a second noise at another scale, and the pattern disappears.",
+"In Unity Shader Graph, add a Simple Noise node with a low scale.",
+"Feed it into the T of a Lerp between your color and a tinted version.",
+"Pro tip: keep it subtle. You want variation, not stains.",
+"Follow for a tech art tip every day."]}
