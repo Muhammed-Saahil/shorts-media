@@ -1,0 +1,16 @@
+{"title":"The Janitor's Secret","cast":{
+ "narr":{"name":"","ref":"am_puck","exag":0.45,"cfg":0.5},
+ "me":{"name":"Leo","ref":"am_puck","exag":0.5,"cfg":0.5},
+ "jake":{"name":"Jake","ref":"am_echo","exag":0.7,"cfg":0.4},
+ "ben":{"name":"Mr. Ben","ref":"bm_george","exag":0.45,"cfg":0.5},
+ "teacher":{"name":"Principal","ref":"af_sarah","exag":0.5,"cfg":0.5}},
+"lines":[
+ ["narr","Everyone at my school made fun of the old janitor."],
+ ["jake","Hey, mop guy! You missed a spot!"],
+ ["narr","I was the only one who ever said thank you."],
+ ["me","Thanks for fixing my locker, Mr. Ben."],
+ ["ben","Anytime, kid."],
+ ["narr","Then, on the last day of school... the principal walked out."],
+ ["teacher","Everyone... meet the man who owns this school. Mr. Ben."],
+ ["jake","Wait... what?!"],
+ ["ben","Jake. You missed a spot."]]}
