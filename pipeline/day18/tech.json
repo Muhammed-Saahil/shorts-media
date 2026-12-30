@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"One grayscale texture, endless color variants. Use a gradient map.",
+"In Unreal, take the grayscale value of your texture.",
+"Append a 0.5 and use it as the UVs of a small gradient ramp texture.",
+"Swap the ramp, and the same rock turns into lava, ice or moss.",
+"In Unity Shader Graph, add a Gradient node and a Sample Gradient node.",
+"Plug your grayscale value into Time, then into Base Color.",
+"Pro tip: set the ramp texture to Clamp so the ends don't wrap around.",
+"Follow for a tech art tip every day."]}
