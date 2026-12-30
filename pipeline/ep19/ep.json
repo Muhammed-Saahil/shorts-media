@@ -1,0 +1,15 @@
+{"title":"The Lemonade Deal","cast":{
+ "narr":{"name":"","ref":"am_puck","exag":0.45,"cfg":0.5},
+ "me":{"name":"Leo","ref":"am_puck","exag":0.5,"cfg":0.5},
+ "jake":{"name":"Jake","ref":"am_echo","exag":0.7,"cfg":0.4},
+ "grant":{"name":"Mr. Grant","ref":"bm_george","exag":0.5,"cfg":0.5}},
+"lines":[
+ ["narr","Everyone laughed at my tiny lemonade stand."],
+ ["jake","Lemonade? In winter? Nobody's buying that, loser."],
+ ["narr","He was right. For three whole hours... nobody came."],
+ ["me","Okay... one more hour. Then I quit."],
+ ["narr","Then a black car pulled up. And a man stepped out."],
+ ["grant","Kid... this is the best lemonade I've ever had."],
+ ["grant","I run the biggest juice company in town. Want a deal?"],
+ ["jake","Wait. Are you serious right now?!"],
+ ["me","Sorry, Jake. Stand's closed. Business meeting."]]}
