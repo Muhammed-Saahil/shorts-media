@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Want a reveal effect that follows your player? Use a sphere mask.",
+"In Unreal, add a SphereMask node. Plug Absolute World Position into A.",
+"Feed your player's location into B, from a Material Parameter Collection.",
+"Radius sets the size. Hardness sets how sharp the edge is.",
+"Use the mask as the Alpha of a Lerp between two materials.",
+"In Unity Shader Graph, the Sphere Mask node works the same way: Coords, Center, Radius, Hardness.",
+"Pro tip: add a little noise to the radius for a magical, burning edge.",
+"Follow for a tech art tip every day."]}
