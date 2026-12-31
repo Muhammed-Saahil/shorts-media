@@ -1,0 +1,15 @@
+{"title":"The Snowball Bet","cast":{
+ "narr":{"name":"","ref":"am_puck","exag":0.45,"cfg":0.5},
+ "me":{"name":"Leo","ref":"am_puck","exag":0.5,"cfg":0.5},
+ "max":{"name":"Max","ref":"am_echo","exag":0.7,"cfg":0.4},
+ "mia":{"name":"Mia","ref":"af_bella","exag":0.6,"cfg":0.45}},
+"lines":[
+ ["narr","The biggest kid on my street challenged me to a snowball fight."],
+ ["max","Loser shovels my driveway for a month. Deal?"],
+ ["narr","He had five friends. I had... nobody."],
+ ["narr","So I spent all night building the biggest snow fort ever."],
+ ["max","Ha! A fort won't save you, Leo!"],
+ ["mia","Maybe not. But we will!"],
+ ["narr","My little sister's entire class jumped out from behind it."],
+ ["max","Wait... that's twenty kids!"],
+ ["me","Hope you like shoveling, Max."]]}
