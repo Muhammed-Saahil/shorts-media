@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Spinning portals, fans and loading rings, with zero animation. Rotate the UVs.",
+"In Unreal, add a Rotator node and plug your Texture Coordinate into Coordinate.",
+"Set Center X and Y to 0.5 so it spins around the middle.",
+"Speed controls how fast it turns. Negative speed spins the other way.",
+"Feed the rotated UVs into your texture. Done.",
+"In Unity Shader Graph, use the Rotate node: UV, Center and Rotation. Drive Rotation with Time.",
+"Pro tip: stack two layers spinning opposite ways for a deep vortex.",
+"Follow for a tech art tip every day."]}
