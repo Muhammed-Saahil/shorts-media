@@ -1,0 +1,15 @@
+{"title":"Never Race A Legend","cast":{
+ "narr":{"name":"","ref":"am_puck","exag":0.45,"cfg":0.5},
+ "me":{"name":"Leo","ref":"am_puck","exag":0.5,"cfg":0.5},
+ "kai":{"name":"Kai","ref":"am_echo","exag":0.7,"cfg":0.4},
+ "gramps":{"name":"Grandpa Joe","ref":"bm_george","exag":0.45,"cfg":0.5}},
+"lines":[
+ ["narr","My grandpa challenged the fastest kid in school to a race."],
+ ["kai","Old man, you'll need a nap halfway!"],
+ ["gramps","We'll see, kid. Once around the block."],
+ ["narr","Everyone thought Grandpa would lose. Even me."],
+ ["narr","Then he took off his jacket... and under it was a gold medal."],
+ ["kai","Wait... is that real?!"],
+ ["gramps","Nineteen seventy-two. Hundred meters."],
+ ["narr","Kai didn't even make it to the corner."],
+ ["me","Told you, Kai. Never race a legend."]]}
