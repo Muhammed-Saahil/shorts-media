@@ -1,0 +1,15 @@
+{"title":"The Creepy House","cast":{
+ "narr":{"name":"","ref":"am_puck","exag":0.45,"cfg":0.5},
+ "me":{"name":"Leo","ref":"am_puck","exag":0.5,"cfg":0.5},
+ "zoe":{"name":"Zoe","ref":"af_bella","exag":0.6,"cfg":0.45},
+ "vale":{"name":"Mrs. Vale","ref":"af_sarah","exag":0.45,"cfg":0.5}},
+"lines":[
+ ["narr","My friends dared me to knock on the creepiest house on our street."],
+ ["zoe","Nobody comes out of there, Leo. Ever."],
+ ["narr","My hands were shaking. I knocked three times."],
+ ["narr","The door creaked open... and an old lady stared at me."],
+ ["vale","You're the kid who keeps beating my game online, aren't you?"],
+ ["me","Wait... you made Sky Builders?!"],
+ ["vale","Want to test the new level before anyone else?"],
+ ["zoe","No way! Can I come too?!"],
+ ["me","Sorry, Zoe. Testers only."]]}
