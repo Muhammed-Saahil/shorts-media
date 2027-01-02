@@ -1,0 +1,9 @@
+{"voice":"am_michael","speed":1.05,"lines":[
+"Want that cel-shaded cartoon look? Posterize your lighting.",
+"In Unreal, take your smooth lighting value and Multiply it by the number of steps.",
+"Then Floor it. This snaps every value down to a whole number.",
+"Divide by the same steps, and you get clean bands of light.",
+"More steps means softer shading. Two or three steps looks most cartoony.",
+"In Unity Shader Graph, the Posterize node does it in one go: In and Steps.",
+"Pro tip: posterize your colors too, for a retro pixel art vibe.",
+"Follow for a tech art tip every day."]}
